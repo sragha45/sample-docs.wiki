@@ -1,6 +1,6 @@
 [[ https://cdn2.hubspot.net/hubfs/4956879/docs.png ]]
 
-##Welcome to the sample-docs wiki!
+## Welcome to the sample-docs wiki!
 
 This is where your content would go!
 
